@@ -1,0 +1,49 @@
+{
+ "cycle": "S",
+ "asof": "2026-11-30",
+ "mode": "ghost",
+ "ts_utc": "2026-12-01T09:54:14+00:00",
+ "smoke": false,
+ "controls": {
+  "kill": false,
+  "pause_entries": false,
+  "locked_symbols": [],
+  "manual_orders": []
+ },
+ "account": {
+  "source": "twin (ghost rehearsal)",
+  "cash": 77111.91,
+  "equity": 86293.61
+ },
+ "positions_before": {
+  "MRNA": 14,
+  "RPRX": 83
+ },
+ "plan": {
+  "submit": [
+   {
+    "code": "ORKA",
+    "side": "buy",
+    "qty": 30,
+    "client_order_id": "nafa-2026-11-30-ORKA-buy-1fd1bdb5",
+    "forced": false
+   }
+  ],
+  "skipped": [],
+  "adjusted": [],
+  "cash_left_estimate": 73900.31
+ },
+ "submissions": [
+  {
+   "code": "ORKA",
+   "side": "buy",
+   "qty": 30,
+   "client_order_id": "nafa-2026-11-30-ORKA-buy-1fd1bdb5",
+   "forced": false,
+   "broker_id": null,
+   "broker_status": "ghost-logged"
+  }
+ ],
+ "failures": [],
+ "status": "ghost_recorded"
+}
