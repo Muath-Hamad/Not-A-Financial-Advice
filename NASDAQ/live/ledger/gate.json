@@ -1,13 +1,8 @@
 {
- "streak": 43,
+ "streak": 44,
  "target": 10,
  "passed": true,
  "history": [
-  {
-   "asof": "2026-10-21",
-   "hash8": "1a2549cd",
-   "match": true
-  },
   {
    "asof": "2026-10-22",
    "hash8": "8d096a10",
@@ -152,7 +147,12 @@
    "asof": "2026-12-07",
    "hash8": "b5332b0e",
    "match": true
+  },
+  {
+   "asof": "2026-12-08",
+   "hash8": "373d3d62",
+   "match": true
   }
  ],
- "updated": "2026-12-07"
+ "updated": "2026-12-08"
 }
