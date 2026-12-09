@@ -1,0 +1,12 @@
+{
+ "cycle": "B",
+ "asof": "2026-12-08",
+ "orders_from": "2026-12-07",
+ "ts_utc": "2026-12-09T00:22:47+00:00",
+ "smoke": false,
+ "ledger_matches_twin": true,
+ "opens": {
+  "IXIC": 23899.2715
+ },
+ "status": "ok"
+}
