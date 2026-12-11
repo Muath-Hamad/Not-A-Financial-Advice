@@ -1,0 +1,39 @@
+{
+ "asof": "2026-12-10",
+ "mode": "ghost",
+ "orders": [
+  {
+   "code": "ORKA",
+   "side": "sell",
+   "all": true,
+   "reason": "de-risk to 4% target gross",
+   "ttl": 5,
+   "queued": "2026-12-10",
+   "client_order_id": "nafa-2026-12-10-ORKA-sell-484340dd",
+   "ref_close": 94.720001,
+   "share_preview": {
+    "symbol": "ORKA",
+    "side": "sell",
+    "qty": 26
+   },
+   "blocked": []
+  },
+  {
+   "code": "KNSA",
+   "side": "sell",
+   "all": true,
+   "reason": "de-risk to 4% target gross",
+   "ttl": 5,
+   "queued": "2026-12-10",
+   "client_order_id": "nafa-2026-12-10-KNSA-sell-4fa074dd",
+   "ref_close": 101.169998,
+   "share_preview": {
+    "symbol": "KNSA",
+    "side": "sell",
+    "qty": 41
+   },
+   "blocked": []
+  }
+ ],
+ "generated_utc": "2026-12-11T10:47:40+00:00"
+}
