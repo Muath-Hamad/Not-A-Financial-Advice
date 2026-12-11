@@ -1,0 +1,67 @@
+{
+ "cycle": "S",
+ "asof": "2026-12-10",
+ "mode": "ghost",
+ "ts_utc": "2026-12-11T10:56:24+00:00",
+ "smoke": false,
+ "controls": {
+  "kill": false,
+  "pause_entries": false,
+  "locked_symbols": [],
+  "manual_orders": []
+ },
+ "account": {
+  "source": "twin (ghost rehearsal)",
+  "cash": 68651.27,
+  "equity": 83373.4
+ },
+ "positions_before": {
+  "MRNA": 13,
+  "RPRX": 71,
+  "ORKA": 26,
+  "KNSA": 41
+ },
+ "plan": {
+  "submit": [
+   {
+    "code": "ORKA",
+    "side": "sell",
+    "qty": 26,
+    "client_order_id": "nafa-2026-12-10-ORKA-sell-484340dd",
+    "forced": false
+   },
+   {
+    "code": "KNSA",
+    "side": "sell",
+    "qty": 41,
+    "client_order_id": "nafa-2026-12-10-KNSA-sell-4fa074dd",
+    "forced": false
+   }
+  ],
+  "skipped": [],
+  "adjusted": [],
+  "cash_left_estimate": 75258.65
+ },
+ "submissions": [
+  {
+   "code": "ORKA",
+   "side": "sell",
+   "qty": 26,
+   "client_order_id": "nafa-2026-12-10-ORKA-sell-484340dd",
+   "forced": false,
+   "broker_id": null,
+   "broker_status": "ghost-logged"
+  },
+  {
+   "code": "KNSA",
+   "side": "sell",
+   "qty": 41,
+   "client_order_id": "nafa-2026-12-10-KNSA-sell-4fa074dd",
+   "forced": false,
+   "broker_id": null,
+   "broker_status": "ghost-logged"
+  }
+ ],
+ "failures": [],
+ "status": "ghost_recorded"
+}
