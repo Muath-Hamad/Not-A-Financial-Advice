@@ -1,0 +1,171 @@
+{
+ "cycle": "A",
+ "ts_utc": "2026-12-12T10:53:53+00:00",
+ "mode": "ghost",
+ "smoke": false,
+ "code_version": "c264a62eca5238ac0dceb09933a482296e40b8d4",
+ "asof": "2026-12-11",
+ "controls": {
+  "kill": false,
+  "pause_entries": false,
+  "excluded_symbols": [
+   "APGE",
+   "AXTI",
+   "BKR",
+   "CRNX",
+   "CWST",
+   "DFTX",
+   "DNTH",
+   "ERAS",
+   "FOX",
+   "FTDR",
+   "HAS",
+   "LQDA",
+   "LYFT",
+   "MMYT",
+   "MRCY",
+   "MWH",
+   "PEP",
+   "RELY",
+   "ROAD",
+   "ROP",
+   "SATA",
+   "SFD",
+   "SFM",
+   "VSEC",
+   "XENE"
+  ],
+  "gross_cap": null,
+  "locked_symbols": [],
+  "pause_adapt": false,
+  "pause_adapt_since": null,
+  "manual_orders": []
+ },
+ "fetch_wait": {
+  "expect": "2026-12-11",
+  "min_coverage": 0.95,
+  "coverage_before": 1.0,
+  "lagging_before": 0,
+  "rounds": [],
+  "coverage_after": 1.0,
+  "lagging_after": 0,
+  "waited_min": 0.0
+ },
+ "data_gate": {
+  "status": "pass",
+  "asof": "2026-12-11",
+  "checks": {
+   "ixic_at_asof": {
+    "pass": true,
+    "last": "2026-12-11"
+   },
+   "fetch_ok": {
+    "pass": true,
+    "value": 0.9812,
+    "min": 0.9
+   },
+   "coverage_at_asof": {
+    "pass": true,
+    "value": 1.0,
+    "min": 0.95,
+    "missing": []
+   },
+   "cross_source": {
+    "pass": true,
+    "compared": 40,
+    "unavailable": 0,
+    "disagreements": [],
+    "agreed": [
+     "IXIC",
+     "MRNA",
+     "RPRX",
+     "ORKA",
+     "KNSA",
+     "NVDA",
+     "AAPL",
+     "GOOGL",
+     "GOOG",
+     "MSFT",
+     "AMZN",
+     "SPCX",
+     "AVGO",
+     "META",
+     "TSLA",
+     "MU",
+     "WMT",
+     "AMD",
+     "ASML",
+     "INTC",
+     "CSCO",
+     "LRCX",
+     "AMAT",
+     "COST",
+     "PLTR",
+     "NFLX",
+     "PANW",
+     "ARM",
+     "KLAC",
+     "SNDK",
+     "TXN",
+     "STX",
+     "AMGN",
+     "CRWD",
+     "LIN",
+     "MRVL",
+     "SHOP",
+     "ADI",
+     "PEP",
+     "WDC"
+    ],
+    "unavailable_codes": [],
+    "tol": 0.005
+   }
+  }
+ },
+ "determinism": {
+  "match": true,
+  "sha256": "43c812617139892c"
+ },
+ "ghost_gate": {
+  "streak": 47,
+  "target": 10,
+  "passed": true
+ },
+ "drawdown_from_peak": -0.1954,
+ "guardrails": {
+  "n_orders": 0,
+  "checked": [],
+  "buy_total": 0.0,
+  "sell_total": 0.0,
+  "turnover": 0.0,
+  "violations": []
+ },
+ "forced_exits": [],
+ "submission": "ghost: the submit step records what it would send",
+ "insights": {
+  "path": "insights/2026-12-11.json",
+  "status": "ok"
+ },
+ "status": "ok",
+ "twin": {
+  "sessions": 54,
+  "equity_final": 83179.21,
+  "ret_total": -0.1682,
+  "n_positions": 2,
+  "n_orders_next_open": 0,
+  "n_trades": 54,
+  "n_adaptations": 0,
+  "decide_errors": 0,
+  "inputs": {
+   "manifest_sha": "efe515b73092e232a67d25dd5ce6d9fa6d6c25baac1089148d6b7d0867ef4fc2",
+   "universe_sha": "d8ec6d0eb3d094ef018abe9b39256eaa68d9ad141be1f4a2aea7e9ad7fd9f01d",
+   "strategy_sha": "a251225eb9a8fc066947ce698844ce718d25167dd07f7c3e23152f555ea31ccd",
+   "engine_sha": "8e94f8d693eee3841c60861e8b4c78d57e8e1da802cbaa7d188abda4fcdf2793",
+   "commission": "0.0",
+   "slippage": "0.0005",
+   "adapt_every": "63",
+   "adapt_pause_from": null
+  }
+ },
+ "duration_s": 439.0
+}
