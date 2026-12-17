@@ -1,0 +1,200 @@
+{
+ "cycle": "A",
+ "ts_utc": "2026-12-17T01:43:24+00:00",
+ "mode": "ghost",
+ "smoke": false,
+ "code_version": "16b355d3fb1b79906b384dfb14d0e4160086716d",
+ "asof": "2026-12-16",
+ "controls": {
+  "kill": false,
+  "pause_entries": false,
+  "excluded_symbols": [
+   "APGE",
+   "AXTI",
+   "BKR",
+   "CRNX",
+   "CWST",
+   "DFTX",
+   "DNTH",
+   "ERAS",
+   "FOX",
+   "FTDR",
+   "HAS",
+   "LQDA",
+   "LYFT",
+   "MMYT",
+   "MRCY",
+   "MWH",
+   "PEP",
+   "RELY",
+   "ROAD",
+   "ROP",
+   "SATA",
+   "SFD",
+   "SFM",
+   "VSEC",
+   "XENE"
+  ],
+  "gross_cap": null,
+  "locked_symbols": [],
+  "pause_adapt": false,
+  "pause_adapt_since": null,
+  "manual_orders": []
+ },
+ "fetch_wait": {
+  "expect": "2026-12-16",
+  "min_coverage": 0.95,
+  "coverage_before": 0.0,
+  "lagging_before": 313,
+  "rounds": [
+   {
+    "minute": 10.1,
+    "polled": 5,
+    "caught_up": 0,
+    "coverage": 0.0
+   },
+   {
+    "minute": 20.1,
+    "polled": 5,
+    "caught_up": 0,
+    "coverage": 0.0
+   },
+   {
+    "minute": 30.2,
+    "polled": 5,
+    "caught_up": 0,
+    "coverage": 0.0
+   },
+   {
+    "minute": 44.1,
+    "polled": 313,
+    "caught_up": 313,
+    "coverage": 1.0
+   }
+  ],
+  "coverage_after": 1.0,
+  "lagging_after": 0,
+  "waited_min": 44.1
+ },
+ "data_gate": {
+  "status": "pass",
+  "asof": "2026-12-16",
+  "checks": {
+   "ixic_at_asof": {
+    "pass": true,
+    "last": "2026-12-16"
+   },
+   "fetch_ok": {
+    "pass": true,
+    "value": 0.9812,
+    "min": 0.9
+   },
+   "coverage_at_asof": {
+    "pass": true,
+    "value": 1.0,
+    "min": 0.95,
+    "missing": []
+   },
+   "cross_source": {
+    "pass": true,
+    "compared": 40,
+    "unavailable": 0,
+    "disagreements": [],
+    "agreed": [
+     "IXIC",
+     "MRNA",
+     "RPRX",
+     "NVDA",
+     "AAPL",
+     "GOOGL",
+     "GOOG",
+     "MSFT",
+     "AMZN",
+     "SPCX",
+     "AVGO",
+     "META",
+     "TSLA",
+     "MU",
+     "WMT",
+     "AMD",
+     "ASML",
+     "INTC",
+     "CSCO",
+     "LRCX",
+     "AMAT",
+     "COST",
+     "PLTR",
+     "NFLX",
+     "PANW",
+     "ARM",
+     "KLAC",
+     "SNDK",
+     "TXN",
+     "STX",
+     "AMGN",
+     "CRWD",
+     "LIN",
+     "MRVL",
+     "SHOP",
+     "ADI",
+     "PEP",
+     "WDC",
+     "QCOM",
+     "GILD"
+    ],
+    "unavailable_codes": [],
+    "tol": 0.005
+   }
+  }
+ },
+ "determinism": {
+  "match": true,
+  "sha256": "59e22d533579f309"
+ },
+ "ghost_gate": {
+  "streak": 48,
+  "target": 10,
+  "passed": true
+ },
+ "drawdown_from_peak": -0.1987,
+ "guardrails": {
+  "n_orders": 0,
+  "checked": [],
+  "buy_total": 0.0,
+  "sell_total": 0.0,
+  "turnover": 0.0,
+  "violations": []
+ },
+ "open_revision": {
+  "n": 0,
+  "worst": 0.0
+ },
+ "forced_exits": [],
+ "submission": "ghost: the submit step records what it would send",
+ "insights": {
+  "path": "insights/2026-12-16.json",
+  "status": "ok"
+ },
+ "status": "ok",
+ "twin": {
+  "sessions": 57,
+  "equity_final": 82834.53,
+  "ret_total": -0.1717,
+  "n_positions": 2,
+  "n_orders_next_open": 0,
+  "n_trades": 54,
+  "n_adaptations": 0,
+  "decide_errors": 0,
+  "inputs": {
+   "manifest_sha": "173193ea5bb8ce79c74e5fb95a3699a921ddd08166d0dd04eb9ef1700e6dee3b",
+   "universe_sha": "d8ec6d0eb3d094ef018abe9b39256eaa68d9ad141be1f4a2aea7e9ad7fd9f01d",
+   "strategy_sha": "a251225eb9a8fc066947ce698844ce718d25167dd07f7c3e23152f555ea31ccd",
+   "engine_sha": "8e94f8d693eee3841c60861e8b4c78d57e8e1da802cbaa7d188abda4fcdf2793",
+   "commission": "0.0",
+   "slippage": "0.0005",
+   "adapt_every": "63",
+   "adapt_pause_from": null
+  }
+ },
+ "duration_s": 3087.6
+}
