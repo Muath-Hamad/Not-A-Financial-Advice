@@ -1,0 +1,23 @@
+{
+ "asof": "2026-12-17",
+ "mode": "ghost",
+ "orders": [
+  {
+   "code": "KNSA",
+   "side": "buy",
+   "sar": 5884.62,
+   "reason": "rank 3 momentum, 6% off the 52w high, ATR 4.0% -> 13% line",
+   "ttl": 5,
+   "queued": "2026-12-17",
+   "client_order_id": "nafa-2026-12-17-KNSA-buy-c907b675",
+   "ref_close": 104.300003,
+   "share_preview": {
+    "symbol": "KNSA",
+    "side": "buy",
+    "qty": 56
+   },
+   "blocked": []
+  }
+ ],
+ "generated_utc": "2026-12-18T00:14:04+00:00"
+}
