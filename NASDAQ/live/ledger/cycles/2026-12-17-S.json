@@ -1,0 +1,49 @@
+{
+ "cycle": "S",
+ "asof": "2026-12-17",
+ "mode": "ghost",
+ "ts_utc": "2026-12-18T00:21:31+00:00",
+ "smoke": false,
+ "controls": {
+  "kill": false,
+  "pause_entries": false,
+  "locked_symbols": [],
+  "manual_orders": []
+ },
+ "account": {
+  "source": "twin (ghost rehearsal)",
+  "cash": 75210.29,
+  "equity": 83097.61
+ },
+ "positions_before": {
+  "MRNA": 13,
+  "RPRX": 71
+ },
+ "plan": {
+  "submit": [
+   {
+    "code": "KNSA",
+    "side": "buy",
+    "qty": 56,
+    "client_order_id": "nafa-2026-12-17-KNSA-buy-c907b675",
+    "forced": false
+   }
+  ],
+  "skipped": [],
+  "adjusted": [],
+  "cash_left_estimate": 69366.57
+ },
+ "submissions": [
+  {
+   "code": "KNSA",
+   "side": "buy",
+   "qty": 56,
+   "client_order_id": "nafa-2026-12-17-KNSA-buy-c907b675",
+   "forced": false,
+   "broker_id": null,
+   "broker_status": "ghost-logged"
+  }
+ ],
+ "failures": [],
+ "status": "ghost_recorded"
+}
