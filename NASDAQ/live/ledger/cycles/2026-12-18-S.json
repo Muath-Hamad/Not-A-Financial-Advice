@@ -1,0 +1,50 @@
+{
+ "cycle": "S",
+ "asof": "2026-12-18",
+ "mode": "ghost",
+ "ts_utc": "2026-12-19T00:15:34+00:00",
+ "smoke": false,
+ "controls": {
+  "kill": false,
+  "pause_entries": false,
+  "locked_symbols": [],
+  "manual_orders": []
+ },
+ "account": {
+  "source": "twin (ghost rehearsal)",
+  "cash": 69383.38,
+  "equity": 83152.03
+ },
+ "positions_before": {
+  "MRNA": 13,
+  "RPRX": 71,
+  "KNSA": 56
+ },
+ "plan": {
+  "submit": [
+   {
+    "code": "SYRE",
+    "side": "buy",
+    "qty": 86,
+    "client_order_id": "nafa-2026-12-18-SYRE-buy-0c9b3160",
+    "forced": false
+   }
+  ],
+  "skipped": [],
+  "adjusted": [],
+  "cash_left_estimate": 60233.57
+ },
+ "submissions": [
+  {
+   "code": "SYRE",
+   "side": "buy",
+   "qty": 86,
+   "client_order_id": "nafa-2026-12-18-SYRE-buy-0c9b3160",
+   "forced": false,
+   "broker_id": null,
+   "broker_status": "ghost-logged"
+  }
+ ],
+ "failures": [],
+ "status": "ghost_recorded"
+}
