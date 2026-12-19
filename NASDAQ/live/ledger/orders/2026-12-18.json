@@ -1,0 +1,23 @@
+{
+ "asof": "2026-12-18",
+ "mode": "ghost",
+ "orders": [
+  {
+   "code": "SYRE",
+   "side": "buy",
+   "sar": 9197.15,
+   "reason": "rank 4 momentum, 4% off the 52w high, ATR 4.8% -> 11% line",
+   "ttl": 5,
+   "queued": "2026-12-18",
+   "client_order_id": "nafa-2026-12-18-SYRE-buy-0c9b3160",
+   "ref_close": 106.339996,
+   "share_preview": {
+    "symbol": "SYRE",
+    "side": "buy",
+    "qty": 86
+   },
+   "blocked": []
+  }
+ ],
+ "generated_utc": "2026-12-19T00:07:41+00:00"
+}
