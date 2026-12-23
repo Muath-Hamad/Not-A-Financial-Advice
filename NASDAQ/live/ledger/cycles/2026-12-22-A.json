@@ -1,0 +1,257 @@
+{
+ "cycle": "A",
+ "ts_utc": "2026-12-23T01:03:57+00:00",
+ "mode": "ghost",
+ "smoke": false,
+ "code_version": "dfa948268c76db4e8cab154a096cdcda0c90372b",
+ "asof": "2026-12-22",
+ "controls": {
+  "kill": false,
+  "pause_entries": false,
+  "excluded_symbols": [
+   "APGE",
+   "AXTI",
+   "BKR",
+   "CRNX",
+   "CWST",
+   "DFTX",
+   "DNTH",
+   "ERAS",
+   "FOX",
+   "FTDR",
+   "HAS",
+   "LQDA",
+   "LYFT",
+   "MMYT",
+   "MRCY",
+   "MWH",
+   "PEP",
+   "RELY",
+   "ROAD",
+   "ROP",
+   "SATA",
+   "SFD",
+   "SFM",
+   "VSEC",
+   "XENE"
+  ],
+  "gross_cap": null,
+  "locked_symbols": [],
+  "pause_adapt": false,
+  "pause_adapt_since": null,
+  "manual_orders": []
+ },
+ "fetch_wait": {
+  "expect": "2026-12-22",
+  "min_coverage": 0.95,
+  "coverage_before": 0.0,
+  "lagging_before": 314,
+  "rounds": [
+   {
+    "minute": 10.1,
+    "polled": 5,
+    "caught_up": 0,
+    "coverage": 0.0
+   },
+   {
+    "minute": 20.1,
+    "polled": 5,
+    "caught_up": 0,
+    "coverage": 0.0
+   },
+   {
+    "minute": 30.2,
+    "polled": 5,
+    "caught_up": 0,
+    "coverage": 0.0
+   },
+   {
+    "minute": 40.3,
+    "polled": 5,
+    "caught_up": 0,
+    "coverage": 0.0
+   },
+   {
+    "minute": 50.3,
+    "polled": 5,
+    "caught_up": 0,
+    "coverage": 0.0
+   },
+   {
+    "minute": 60.4,
+    "polled": 5,
+    "caught_up": 0,
+    "coverage": 0.0
+   },
+   {
+    "minute": 70.5,
+    "polled": 5,
+    "caught_up": 0,
+    "coverage": 0.0
+   },
+   {
+    "minute": 80.5,
+    "polled": 5,
+    "caught_up": 0,
+    "coverage": 0.0
+   },
+   {
+    "minute": 90.6,
+    "polled": 5,
+    "caught_up": 0,
+    "coverage": 0.0
+   },
+   {
+    "minute": 100.6,
+    "polled": 5,
+    "caught_up": 0,
+    "coverage": 0.0
+   },
+   {
+    "minute": 110.7,
+    "polled": 5,
+    "caught_up": 0,
+    "coverage": 0.0
+   },
+   {
+    "minute": 120.8,
+    "polled": 5,
+    "caught_up": 0,
+    "coverage": 0.0
+   },
+   {
+    "minute": 130.8,
+    "polled": 5,
+    "caught_up": 0,
+    "coverage": 0.0
+   },
+   {
+    "minute": 140.9,
+    "polled": 5,
+    "caught_up": 0,
+    "coverage": 0.0
+   },
+   {
+    "minute": 151.0,
+    "polled": 5,
+    "caught_up": 0,
+    "coverage": 0.0
+   },
+   {
+    "minute": 161.0,
+    "polled": 5,
+    "caught_up": 0,
+    "coverage": 0.0
+   },
+   {
+    "minute": 171.1,
+    "polled": 5,
+    "caught_up": 0,
+    "coverage": 0.0
+   }
+  ],
+  "gave_up": true,
+  "coverage_after": 0.0,
+  "lagging_after": 314,
+  "waited_min": 171.1
+ },
+ "data_gate": {
+  "status": "trip",
+  "asof": "2026-12-22",
+  "checks": {
+   "ixic_at_asof": {
+    "pass": true,
+    "last": "2026-12-22"
+   },
+   "fetch_ok": {
+    "pass": true,
+    "value": 0.9844,
+    "min": 0.9
+   },
+   "coverage_at_asof": {
+    "pass": false,
+    "value": 0.0,
+    "min": 0.95,
+    "missing": [
+     "AAOI",
+     "AAON",
+     "AAPL",
+     "ABNB",
+     "ABVX",
+     "ACMR",
+     "ADBE",
+     "ADI",
+     "ADP",
+     "ADSK",
+     "AEIS",
+     "ALAB",
+     "ALGM",
+     "ALGN",
+     "ALKS",
+     "ALNY",
+     "AMAT",
+     "AMD",
+     "AMGN",
+     "AMKR",
+     "AMZN",
+     "APA",
+     "APP",
+     "APPF",
+     "ARGX"
+    ]
+   },
+   "cross_source": {
+    "pass": true,
+    "compared": 1,
+    "unavailable": 39,
+    "disagreements": [],
+    "agreed": [
+     "IXIC"
+    ],
+    "unavailable_codes": [
+     "MRNA",
+     "RPRX",
+     "KNSA",
+     "SYRE",
+     "REGN",
+     "NVDA",
+     "AAPL",
+     "GOOGL",
+     "GOOG",
+     "MSFT",
+     "AMZN",
+     "SPCX",
+     "AVGO",
+     "META",
+     "TSLA",
+     "MU",
+     "WMT",
+     "AMD",
+     "ASML",
+     "INTC",
+     "CSCO",
+     "LRCX",
+     "AMAT",
+     "COST",
+     "PLTR",
+     "NFLX",
+     "PANW",
+     "ARM",
+     "KLAC",
+     "SNDK",
+     "TXN",
+     "STX",
+     "AMGN",
+     "CRWD",
+     "LIN",
+     "MRVL",
+     "SHOP",
+     "ADI",
+     "PEP"
+    ],
+    "tol": 0.005
+   }
+  }
+ },
+ "status": "data_gate_tripped"
+}
