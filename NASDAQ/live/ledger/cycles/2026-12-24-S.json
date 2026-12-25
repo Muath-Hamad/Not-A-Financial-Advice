@@ -1,0 +1,40 @@
+{
+ "cycle": "S",
+ "asof": "2026-12-24",
+ "mode": "ghost",
+ "ts_utc": "2026-12-25T02:38:36+00:00",
+ "smoke": false,
+ "controls": {
+  "kill": false,
+  "pause_entries": false,
+  "locked_symbols": [],
+  "manual_orders": []
+ },
+ "account": {
+  "source": "twin (ghost rehearsal)",
+  "cash": 50932.82,
+  "equity": 83309.97
+ },
+ "positions_before": {
+  "MRNA": 13,
+  "RPRX": 71,
+  "KNSA": 56,
+  "SYRE": 86,
+  "REGN": 2,
+  "ONC": 16
+ },
+ "plan": {
+  "submit": [],
+  "skipped": [
+   {
+    "code": "ERAS",
+    "side": "buy",
+    "client_order_id": "nafa-2026-12-24-ERAS-buy-bcbe6d83",
+    "reason": "blocked: excluded"
+   }
+  ],
+  "adjusted": [],
+  "cash_left_estimate": 50932.82
+ },
+ "status": "nothing_to_send"
+}
