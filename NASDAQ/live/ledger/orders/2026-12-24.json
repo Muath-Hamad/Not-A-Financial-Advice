@@ -1,0 +1,25 @@
+{
+ "asof": "2026-12-24",
+ "mode": "ghost",
+ "orders": [
+  {
+   "code": "ERAS",
+   "side": "buy",
+   "sar": 6051.55,
+   "reason": "rank 8 momentum, 13% off the 52w high, ATR 5.9% -> 9% line",
+   "ttl": 5,
+   "queued": "2026-12-24",
+   "client_order_id": "nafa-2026-12-24-ERAS-buy-bcbe6d83",
+   "ref_close": 19.610001,
+   "share_preview": {
+    "symbol": "ERAS",
+    "side": "buy",
+    "qty": 308
+   },
+   "blocked": [
+    "excluded"
+   ]
+  }
+ ],
+ "generated_utc": "2026-12-25T01:06:11+00:00"
+}
