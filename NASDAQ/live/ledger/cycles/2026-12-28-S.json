@@ -1,0 +1,70 @@
+{
+ "cycle": "S",
+ "asof": "2026-12-28",
+ "mode": "ghost",
+ "ts_utc": "2026-12-29T03:36:57+00:00",
+ "smoke": false,
+ "controls": {
+  "kill": false,
+  "pause_entries": false,
+  "locked_symbols": [],
+  "manual_orders": []
+ },
+ "account": {
+  "source": "twin (ghost rehearsal)",
+  "cash": 44888.85,
+  "equity": 82473.67
+ },
+ "positions_before": {
+  "MRNA": 13,
+  "RPRX": 71,
+  "KNSA": 56,
+  "SYRE": 86,
+  "REGN": 2,
+  "ONC": 16,
+  "ERAS": 309
+ },
+ "plan": {
+  "submit": [
+   {
+    "code": "MRNA",
+    "side": "sell",
+    "qty": 13,
+    "client_order_id": "nafa-2026-12-28-MRNA-sell-5fb14c64",
+    "forced": false
+   },
+   {
+    "code": "ERAS",
+    "side": "sell",
+    "qty": 309,
+    "client_order_id": "nafa-2026-12-28-ERAS-sell-bf983578",
+    "forced": true
+   }
+  ],
+  "skipped": [],
+  "adjusted": [],
+  "cash_left_estimate": 53795.69
+ },
+ "submissions": [
+  {
+   "code": "MRNA",
+   "side": "sell",
+   "qty": 13,
+   "client_order_id": "nafa-2026-12-28-MRNA-sell-5fb14c64",
+   "forced": false,
+   "broker_id": null,
+   "broker_status": "ghost-logged"
+  },
+  {
+   "code": "ERAS",
+   "side": "sell",
+   "qty": 309,
+   "client_order_id": "nafa-2026-12-28-ERAS-sell-bf983578",
+   "forced": true,
+   "broker_id": null,
+   "broker_status": "ghost-logged"
+  }
+ ],
+ "failures": [],
+ "status": "ghost_recorded"
+}
