@@ -1,0 +1,38 @@
+{
+ "asof": "2026-12-28",
+ "mode": "ghost",
+ "orders": [
+  {
+   "code": "MRNA",
+   "side": "sell",
+   "all": true,
+   "reason": "time stop: 36 sessions at -0.1%",
+   "ttl": 5,
+   "queued": "2026-12-28",
+   "client_order_id": "nafa-2026-12-28-MRNA-sell-5fb14c64",
+   "ref_close": 234.820007,
+   "share_preview": {
+    "symbol": "MRNA",
+    "side": "sell",
+    "qty": 13
+   },
+   "blocked": []
+  },
+  {
+   "code": "ERAS",
+   "side": "sell",
+   "all": true,
+   "forced": true,
+   "reason": "sharia/exclusion: forced exit at the next open",
+   "client_order_id": "nafa-2026-12-28-ERAS-sell-bf983578",
+   "ref_close": 18.959999,
+   "share_preview": {
+    "symbol": "ERAS",
+    "side": "sell",
+    "qty": 309
+   },
+   "blocked": []
+  }
+ ],
+ "generated_utc": "2026-12-29T03:29:20+00:00"
+}
