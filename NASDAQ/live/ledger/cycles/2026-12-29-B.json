@@ -1,0 +1,14 @@
+{
+ "cycle": "B",
+ "asof": "2026-12-29",
+ "orders_from": "2026-12-28",
+ "ts_utc": "2026-12-29T20:58:58+00:00",
+ "smoke": false,
+ "ledger_matches_twin": true,
+ "opens": {
+  "ERAS": 18.97,
+  "MRNA": 235.01,
+  "IXIC": 25056.5391
+ },
+ "status": "ok"
+}
