@@ -1,0 +1,22 @@
+{
+ "asof": "2026-12-29",
+ "mode": "ghost",
+ "orders": [
+  {
+   "code": "ERAS",
+   "side": "sell",
+   "all": true,
+   "forced": true,
+   "reason": "sharia/exclusion: forced exit at the next open",
+   "client_order_id": "nafa-2026-12-29-ERAS-sell-92b03e4a",
+   "ref_close": 18.33,
+   "share_preview": {
+    "symbol": "ERAS",
+    "side": "sell",
+    "qty": 309
+   },
+   "blocked": []
+  }
+ ],
+ "generated_utc": "2026-12-30T01:46:36+00:00"
+}
