@@ -1,0 +1,69 @@
+{
+ "cycle": "S",
+ "asof": "2026-12-30",
+ "mode": "ghost",
+ "ts_utc": "2026-12-31T02:42:23+00:00",
+ "smoke": false,
+ "controls": {
+  "kill": false,
+  "pause_entries": false,
+  "locked_symbols": [],
+  "manual_orders": []
+ },
+ "account": {
+  "source": "twin (ghost rehearsal)",
+  "cash": 47946.22,
+  "equity": 81989.62
+ },
+ "positions_before": {
+  "RPRX": 71,
+  "KNSA": 56,
+  "SYRE": 86,
+  "REGN": 2,
+  "ONC": 16,
+  "ERAS": 309
+ },
+ "plan": {
+  "submit": [
+   {
+    "code": "ERAS",
+    "side": "sell",
+    "qty": 309,
+    "client_order_id": "nafa-2026-12-30-ERAS-sell-4adf4e53",
+    "forced": true
+   },
+   {
+    "code": "RPRX",
+    "side": "sell",
+    "qty": 51,
+    "client_order_id": "nafa-2026-12-30-RPRX-sell-8becd928",
+    "forced": false
+   }
+  ],
+  "skipped": [],
+  "adjusted": [],
+  "cash_left_estimate": 56932.48
+ },
+ "submissions": [
+  {
+   "code": "ERAS",
+   "side": "sell",
+   "qty": 309,
+   "client_order_id": "nafa-2026-12-30-ERAS-sell-4adf4e53",
+   "forced": true,
+   "broker_id": null,
+   "broker_status": "ghost-logged"
+  },
+  {
+   "code": "RPRX",
+   "side": "sell",
+   "qty": 51,
+   "client_order_id": "nafa-2026-12-30-RPRX-sell-8becd928",
+   "forced": false,
+   "broker_id": null,
+   "broker_status": "ghost-logged"
+  }
+ ],
+ "failures": [],
+ "status": "ghost_recorded"
+}
