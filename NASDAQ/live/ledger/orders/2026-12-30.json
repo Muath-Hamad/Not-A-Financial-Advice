@@ -1,0 +1,39 @@
+{
+ "asof": "2026-12-30",
+ "mode": "ghost",
+ "orders": [
+  {
+   "code": "ERAS",
+   "side": "sell",
+   "all": true,
+   "reason": "de-risk to 30% target gross",
+   "ttl": 5,
+   "queued": "2026-12-30",
+   "client_order_id": "nafa-2026-12-30-ERAS-sell-4adf4e53",
+   "ref_close": 18.01,
+   "share_preview": {
+    "symbol": "ERAS",
+    "side": "sell",
+    "qty": 309
+   },
+   "blocked": []
+  },
+  {
+   "code": "RPRX",
+   "side": "sell",
+   "fraction": 0.731,
+   "reason": "trim 73% to 30% target gross",
+   "ttl": 5,
+   "queued": "2026-12-30",
+   "client_order_id": "nafa-2026-12-30-RPRX-sell-8becd928",
+   "ref_close": 67.169998,
+   "share_preview": {
+    "symbol": "RPRX",
+    "side": "sell",
+    "qty": 51
+   },
+   "blocked": []
+  }
+ ],
+ "generated_utc": "2026-12-31T01:30:25+00:00"
+}
