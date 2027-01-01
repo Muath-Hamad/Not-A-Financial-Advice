@@ -1,0 +1,32 @@
+{
+ "cycle": "S",
+ "asof": "2026-12-31",
+ "mode": "ghost",
+ "ts_utc": "2027-01-01T02:49:44+00:00",
+ "smoke": false,
+ "controls": {
+  "kill": false,
+  "pause_entries": false,
+  "locked_symbols": [],
+  "manual_orders": []
+ },
+ "account": {
+  "source": "twin (ghost rehearsal)",
+  "cash": 56838.99,
+  "equity": 81603.45
+ },
+ "positions_before": {
+  "RPRX": 20,
+  "KNSA": 56,
+  "SYRE": 86,
+  "REGN": 2,
+  "ONC": 16
+ },
+ "plan": {
+  "submit": [],
+  "skipped": [],
+  "adjusted": [],
+  "cash_left_estimate": 56838.99
+ },
+ "status": "nothing_to_send"
+}
